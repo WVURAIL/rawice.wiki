@@ -20,4 +20,4 @@ and run the following command
 
 This first argument starts the data acquisition of the ICE Board according to the configuration given by the second argument. 
 
-Note: if you want to change how often the data is taken, go into the configuration file (config_weathertop_shuffle.yaml) and edit the variable called `baseline_capture_rate` and change it. This value is in units of frames per second. A higher number will collect adc data at a higher rate. 
+Note: if you want to change how often the data is taken, go into the configuration file (config_weathertop_shuffle.yaml) and edit the variable called `baseline_capture_rate` under `raw_data_capture:` and change it. This value is in units of frames per second. A higher number will collect adc data at a higher rate. 
